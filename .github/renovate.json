@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["config:recommended", ":semanticCommitsDisabled"],
+  "extends": ["config:recommended", ":semanticCommitsDisabled", "schedule:quarterly"],
   "labels": ["changelog: skip", "dependencies"],
   "minimumReleaseAge": "7 days",
   "packageRules": [
@@ -10,5 +10,4 @@
       "separateMajorMinor": false
     }
   ],
-  "schedule": ["on the first day of the month"]
 }
